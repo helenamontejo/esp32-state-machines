@@ -16,6 +16,7 @@ Embedded systems coursework, completed in April 2026. Written in C with ESP-IDF 
 | `c-extra-led-button-blink` | One LED-and-button FSM and one blinking FSM (5 s), on two LEDs. |
 | `extra-led-button-blink-temp` | Three FSMs: LED and button, LED and button with timer (15 s) and blinking (1.5 s), on three LEDs. |
 | `d-monitor` | A monitor FSM that supervises the state of the LED-and-button FSM and the blinking one. The most complete exercise. |
+| `e-led-button-modes-3fsm` | Three FSMs on three LEDs: two buttons that switch their LED between blinking (3 s and 6 s), on and off, and one blinking LED (0.6 s). They are run by a cyclic schedule with two 300 ms frames. |
 
 ## Structure
 Each folder is an ESP-IDF project: `main/` holds the code (`app_driver` for the hardware, `fsm` as the base of the state machines and one `fsm_*` per FSM) and `CMakeLists.txt` the build configuration.
