@@ -6,14 +6,7 @@ Embedded systems coursework, completed in April 2026. Written in C with ESP-IDF 
 
 | Folder | What it does |
 |---|---|
-| `a-led-button` | One FSM that controls an LED with a button. |
-| `a-led-button-2fsm` | Two LED-and-button FSMs, one per LED (GPIO 18 and 19), run from the same loop. |
 | `a-led-button-pfd` | Two LED-and-button FSMs, each in its own FreeRTOS task with a different priority. |
-| `b-led-button` | LED and button with a timer (3 s). |
-| `b-led-button-temp-2fsm` | Two LED, button and timer FSMs, with 3 s and 6 s. |
-| `c-blink` | Blinking an LED with an FSM (3 s). |
-| `extra-blink-2fsm` | Two blinking FSMs, with periods of 3 s and 1.5 s. |
-| `c-extra-led-button-blink` | One LED-and-button FSM and one blinking FSM (5 s), on two LEDs. |
 | `extra-led-button-blink-temp` | Three FSMs: LED and button, LED and button with timer (15 s) and blinking (1.5 s), on three LEDs. |
 | `d-monitor` | A monitor FSM that supervises the state of the LED-and-button FSM and the blinking one. The most complete exercise. |
 | `e-led-button-modes-3fsm` | Three FSMs on three LEDs: two buttons that switch their LED between blinking (3 s and 6 s), on and off, and one blinking LED (0.6 s). They are run by a cyclic schedule with two 300 ms frames. |
