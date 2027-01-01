@@ -1,6 +1,6 @@
 # State machines on ESP32
 
-Embedded systems coursework, completed in April 2026. Written in C with ESP-IDF and FreeRTOS for an ESP32. Each exercise models the behaviour of the system with finite state machines (FSM).
+Completed in April 2026. Written in C with ESP-IDF and FreeRTOS for an ESP32. Each exercise models the behaviour of the system with finite state machines (FSM).
 
 ## Exercises
 
